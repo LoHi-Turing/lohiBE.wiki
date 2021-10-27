@@ -45,7 +45,7 @@
 ## Recipe Endpoint
 
 ### <ins>Index Endpoint</ins>
-  
+
   `get /api/v1/recipe?elevation=`
 
   * Need: A valid elevation in feet in the uri
@@ -81,7 +81,11 @@
               },
               ...
             ],
-            "images": []
+            "images": [
+              { "author": "image_by_pexels",
+              "url": "https://lohi-api.s3.us-east-2.amazonaws.com/uploads/e92c335f-3ecf-46d4-8389-39b734876660?response-content-disposition=inline%3B%20filename%3D%22Image%20by%20Pexels%20from%20Pixabay%22%3B%20filename%2A%3DUTF-8%27%27Image%2520by%2520Pexels%2520from%2520Pixabay&response-content-type=image%2Fpng&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAWG7BWRKORFSLZC43%2F20211026%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20211026T022420Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=f2a362b867ada5316aac098762c470b2fd8d738375dc19c6d057222f2c683ef9" },
+              {...}
+            ]
             }
           },
           ...
@@ -99,7 +103,7 @@
         "data": [
         {
           "id": "1",
-          "type": "recipe",
+          "type": "recipe_high",
           "attributes": {
             "title": "Chocolate Chip Banana Bread",
             "description": [
@@ -120,16 +124,14 @@
               },
               ...
             ],
-            "images": []
+            "images": [
+              { "author": "image_by_pexels",
+              "url": "https://lohi-api.s3.us-east-2.amazonaws.com/uploads/e92c335f-3ecf-46d4-8389-39b734876660?response-content-disposition=inline%3B%20filename%3D%22Image%20by%20Pexels%20from%20Pixabay%22%3B%20filename%2A%3DUTF-8%27%27Image%2520by%2520Pexels%2520from%2520Pixabay&response-content-type=image%2Fpng&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAWG7BWRKORFSLZC43%2F20211026%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20211026T022420Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=f2a362b867ada5316aac098762c470b2fd8d738375dc19c6d057222f2c683ef9" },
+              {...}
+            ]
             }
           },
           ...
         ]
       }
       ```
-
-  * Error Reponse:
-
-    * Request: `get /api/v1/recipe?elevation=pie`
-
-    * Response: Not implemented yet
