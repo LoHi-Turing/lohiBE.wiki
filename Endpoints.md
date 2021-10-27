@@ -1,6 +1,6 @@
 ## Location Endpoint
 
-### <ins>Endpoint:</ins>
+### <ins>Endpoint</ins>
 
   `get /api/v1/location?location=`
 
@@ -44,7 +44,7 @@
 
 ## Recipe Endpoint
 
-### <ins>Index Endpoint:</ins>
+### <ins>Index Endpoint</ins>
   
   `get /api/v1/recipe?elevation=`
 
