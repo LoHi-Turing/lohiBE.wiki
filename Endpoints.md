@@ -1,6 +1,8 @@
 ## Location Endpoint
 
-### <ins>Endpoint:</ins> `get /api/v1/location?location=`
+### <ins>Endpoint:</ins>
+
+  `get /api/v1/location?location=`
 
   * Need: A valid city, street, or zip code in the uri
 
@@ -42,7 +44,9 @@
 
 ## Recipe Endpoint
 
-### <ins>Index Endpoint:</ins> `get /api/v1/recipe?elevation=`
+### <ins>Index Endpoint:</ins>
+  
+  `get /api/v1/recipe?elevation=`
 
   * Need: A valid elevation in feet in the uri
 
@@ -128,23 +132,4 @@
 
     * Request: `get /api/v1/recipe?elevation=pie`
 
-    * Response: Do not have one yet
-
-### <ins>Post Endpoint:</ins> `post /api/v1/recipes`
-
-* Need: The post request above with a json body formatted like the following:
-  ```json
-  {
-    "recipe": {
-      "title": "string",
-      "description": [
-        "description 1",
-        "description 2",
-        ...
-      ],
-      "category": "string",
-      "cook_time": "string"
-    },
-    "ingredients": "object or array?" # Need to disuss how you can give us this data
-  }
-  ```
+    * Response: Not implemented yet
