@@ -52,7 +52,7 @@
 
   * Example elevation below 5000 feet:
 
-    * Request: `get /api/v1/recipe?elevation=1000`
+    * Request: `get /api/v1/recipes?elevation=1000`
 
     * Response:
       ```json
@@ -95,7 +95,7 @@
 
   * Example elevation above 5000 feet:
 
-    * Request: `get /api/v1/recipe?elevation=6000`
+    * Request: `get /api/v1/recipes?elevation=6000`
 
     * Response:
       ```json
@@ -135,3 +135,41 @@
         ]
       }
       ```
+### <ins>Create Endpoint</ins>
+
+  `post /api/v1/recipes`
+
+  * Request: `get /api/v1/recipes`
+      
+      * Headers: { Content-Type = application/json }
+      * Body:
+        ```json
+            {
+             "title": "Brownies",
+             "description": ["Step 1", "Step 2", "Step 3"],
+             "category": "Cookies",
+             "cook_time": "45 MINUTES"
+            }
+
+  * Response: 
+     
+     * Body: 
+       ```json 
+          {
+           "data": {
+              "id": "11",
+              "type": "recipe",
+              "attributes": {
+                  "title": "Brownies",
+                  "description": [
+                      "Step 1",
+                      "Step 2",
+                      "Step 3"
+                  ],
+                 "category": "Cookies",
+                 "cook_time": "45 MINUTES",
+                 "ingredients": [],
+                 "images": []
+             }
+           }
+         }
