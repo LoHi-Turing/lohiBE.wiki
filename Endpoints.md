@@ -150,8 +150,8 @@
              "category": "Cookies",
              "cook_time": "45 MINUTES"
              "ingredients": [
-              {title: "sugar", "quantity": "1", "unit": "cups"},
-              {title: "chocolate", "quantity": "1", "unit": "cups"},
+              {"title": "sugar", "quantity": "1", "unit": "cups"},
+              {"title": "chocolate", "quantity": "1", "unit": "cups"},
               ...
              ]
             }
