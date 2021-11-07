@@ -149,6 +149,11 @@
              "description": ["Step 1", "Step 2", "Step 3"],
              "category": "Cookies",
              "cook_time": "45 MINUTES"
+             "ingredients: [
+              {title: 'sugar', quantity: '1', unit: 'cups'},
+              {title: 'chocolate', quantity: '1', 'cups'},
+              ...
+             ]
             }
 
   * Response: 
@@ -168,7 +173,10 @@
                   ],
                  "category": "Cookies",
                  "cook_time": "45 MINUTES",
-                 "ingredients": [],
+                 "ingredients": [
+                 {sugar: '1 cups'},
+                 {chocolate: '1 cups'}
+                 ],
                  "images": []
              }
            }
